@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>unique developer</title>
+	<!-- Latest compiled and minified CSS -->
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+	<!-- jQuery library -->
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+	<!-- Latest compiled JavaScript -->
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+</head>
+<body>
+	<div class="container">
+		<div class="row">
+			<div class="col-md-4 col-sm-6 col-xs-12">
+								<div class="card" style="width: 18rem;">
+				  <img src="img/1logo.png" class="card-img-top" alt="...">
+				  <div class="card-body">
+				    <h5 class="card-title">Card title</h5>
+				    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+				    <a href="#" class="btn btn-primary">Go somewhere</a>
+				  </div>
+				</div>
+			</div>
+
+
+			<div class="col-md-4 col-sm-6 col-xs-12">
+								<div class="card" style="width: 18rem;">
+				  <img src="img/1logo.png" class="card-img-top" alt="...">
+				  <div class="card-body">
+				    <h5 class="card-title">Card title</h5>
+				    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+				    <a href="#" class="btn btn-primary">Go somewhere</a>
+				  </div>
+				</div>
+			</div>
+
+
+			<div class="col-md-4 col-sm-6 col-xs-12">
+								<div class="card" style="width: 18rem;">
+				  <img src="img/1logo.png" class="card-img-top" alt="...">
+				  <div class="card-body">
+				    <h5 class="card-title">Card title</h5>
+				    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+				    <a href="#" class="btn btn-primary">Go somewhere</a>
+				  </div>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css?family=Aleo" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro" rel="stylesheet">
+    <title>E-learning</title>
+    <link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" type="text/css" href="css/signupstyle.css">
+    <link rel="shortcut icon" type="text/css" href="img/mylogo.png">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <style>
+        body {
+            padding-top: 70px;
+        }
+        .modal-content {
+            padding: 20px;
+        }
+        .error {
+            color: red;
+        }
+        .toggle-password {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-inverse navbar-fixed-top">
+        <div class="container">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navi">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <h1 style="color: white;margin-top: 10px;" id="myhead">E-learning</h1>
+            </div>
+            <div class="collapse navbar-collapse" id="navi">
+                <ul class="nav navbar-nav navbar-right">
+                    <li><a href="#" id="our-location" class="btn-success" data-target="#mymodal" data-toggle="modal">Login/Signup</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="slider text-center" id="slider">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <h3 id="login-heading">SIGN UP</h3>
+                <div class="modal-body">
+                    <div class="left-box">
+                        <form id="signup-form" method="POST" action="registration.php"> 
+                            <div class="form-group">
+                                <label><i class="fa fa-user fa-2x"></i>Username:&nbsp</label>
+                                <input type="text" name="name" class="form-control" required>
+                                <div id="username-error" class="error"></div>
+
+                                <label><i class="fa fa-lock fa-2x"></i>Password:&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</label>
+                                <div class="input-group">
+                                    <input type="password" name="password" class="form-control" id="pwd" required>
+                                    <span class="input-group-addon toggle-password" id="toggle-pwd"><i class="fa fa-eye"></i></span>
+                                </div>
+                                <div id="password-error" class="error"></div>
+
+                                <label><i class="fa fa-user fa-2x"></i>Confirm Password:&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</label>
+                                <div class="input-group">
+                                    <input type="password" name="confirm_password" class="form-control" id="cpwd" required>
+                                    <span class="input-group-addon toggle-password" id="toggle-cpwd"><i class="fa fa-eye"></i></span>
+                                </div>
+                                <div id="confirm-password-error" class="error"></div>
+
+                                <label><i class="fa fa-lock fa-2x"></i>Email id:&nbsp&nbsp&nbsp&nbsp&nbsp</label>
+                                <input type="email" name="email" class="form-control" required>
+                                <div id="email-error" class="error"></div><br>
+
+                                <button id="btn-login" type="submit">Sign Up</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script type="text/javascript">
+        $(document).ready(function() {
+            $('#cpwd').keyup(function() {
+                var pwd = $('#pwd').val();
+                var cpwd = $('#cpwd').val();
+                if (cpwd != pwd) {
+                    $('#confirm-password-error').html('**Passwords do not match');
+                } else {
+                    $('#confirm-password-error').html('');
+                }
+            });
+
+            $('#signup-form').on('submit', function(e) {
+                e.preventDefault(); // Prevent form submission for validation
+
+                var password = $('#pwd').val();
+                var email = $('input[name="email"]').val();
+                var username = $('input[name="name"]').val();
+                var passwordPattern = /^(?=.*[a-zA-Z])(?=.*[0-9])(?=.*[!@#$%^&*])[A-Za-z\d!@#$%^&*]{8,}$/;
+                var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                // Clear previous error messages
+                $('#username-error').html('');
+                $('#password-error').html('');
+                $('#email-error').html('');
+
+                // Validate password
+                if (!passwordPattern.test(password)) {
+                    $('#password-error').html('**Password must be at least 8 characters long and include at least one letter, one number, and one special character.');
+                }
+
+                // Validate email
+                if (!emailPattern.test(email)) {
+                    $('#email-error').html('**Please enter a valid email address.');
+                }
+
+                // If all validations pass, check for existing account
+                if (passwordPattern.test(password) && emailPattern.test(email)) {
+                    // AJAX call to check if the username or email already exists
+                    $.ajax({
+                        url: 'check_user.php', // URL to your server-side script
+                        type: 'POST',
+                        data: { username: username, email: email },
+                        success: function(response) {
+                            if (response.exists) {
+                                alert('You already have an account with this username or email.');
+                            } else {
+                                // If the user does not exist, submit the form
+                                $('#signup-form')[0].submit();
+                            }
+                        },
+                        error: function() {
+                            alert('An error occurred while checking your account.');
+                        }
+                    });
+                }
+            });
+
+            // Toggle password visibility
+            $('.toggle-password').click(function() {
+                var input = $(this).siblings('input');
+                var type = input.attr('type') === 'password' ? 'text' : 'password';
+                input.attr('type', type);
+                $(this).find('i').toggleClass('fa-eye fa-eye-slash');
+            });
+        });
+    </script>
+</body>
+</html>
